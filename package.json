@@ -1,0 +1,11 @@
+{
+
+  "type": "module",
+  "scripts": {
+    "optimize": "node optimize.mjs"
+  },
+  "dependencies": {
+    "imagemin": "^8.0.1",
+    "imagemin-pngquant": "^10.0.0"
+  }
+}

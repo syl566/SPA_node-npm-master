@@ -1,0 +1,106 @@
+{
+  "titre": "Présidents de la 5e République française",
+  "source": "Conseil constitutionnel",
+  "presidents": [
+    {
+      "id": 1,
+      "nom": "Charles de Gaulle",
+      "parti": "RPF / UNR",
+      "election": "1959-01-08",
+      "fin_mandat": "1969-04-28",
+      "duree_annees": 10,
+      "motif_fin": "démission",
+      "mandats": [
+        { "debut": "1959-01-08", "fin": "1965-12-19" },
+        { "debut": "1965-12-19", "fin": "1969-04-28" }
+      ]
+    },
+    {
+      "id": 2,
+      "nom": "Georges Pompidou",
+      "parti": "UDR",
+      "election": "1969-06-20",
+      "fin_mandat": "1974-04-02",
+      "duree_annees": 5,
+      "motif_fin": "décès en fonction",
+      "mandats": [
+        { "debut": "1969-06-20", "fin": "1974-04-02" }
+      ]
+    },
+    {
+      "id": 3,
+      "nom": "Valéry Giscard d'Estaing",
+      "parti": "UDF",
+      "election": "1974-05-27",
+      "fin_mandat": "1981-05-21",
+      "duree_annees": 7,
+      "motif_fin": "défaite électorale",
+      "mandats": [
+        { "debut": "1974-05-27", "fin": "1981-05-21" }
+      ]
+    },
+    {
+      "id": 4,
+      "nom": "François Mitterrand",
+      "parti": "PS",
+      "election": "1981-05-21",
+      "fin_mandat": "1995-05-17",
+      "duree_annees": 14,
+      "motif_fin": "fin de mandat",
+      "mandats": [
+        { "debut": "1981-05-21", "fin": "1988-05-08" },
+        { "debut": "1988-05-08", "fin": "1995-05-17" }
+      ]
+    },
+    {
+      "id": 5,
+      "nom": "Jacques Chirac",
+      "parti": "RPR / UMP",
+      "election": "1995-05-17",
+      "fin_mandat": "2007-05-16",
+      "duree_annees": 12,
+      "motif_fin": "fin de mandat",
+      "mandats": [
+        { "debut": "1995-05-17", "fin": "2002-05-05" },
+        { "debut": "2002-05-05", "fin": "2007-05-16" }
+      ]
+    },
+    {
+      "id": 6,
+      "nom": "Nicolas Sarkozy",
+      "parti": "UMP",
+      "election": "2007-05-16",
+      "fin_mandat": "2012-05-15",
+      "duree_annees": 5,
+      "motif_fin": "défaite électorale",
+      "mandats": [
+        { "debut": "2007-05-16", "fin": "2012-05-15" }
+      ]
+    },
+    {
+      "id": 7,
+      "nom": "François Hollande",
+      "parti": "PS",
+      "election": "2012-05-15",
+      "fin_mandat": "2017-05-14",
+      "duree_annees": 5,
+      "motif_fin": "non-candidature",
+      "mandats": [
+        { "debut": "2012-05-15", "fin": "2017-05-14" }
+      ]
+    },
+    {
+      "id": 8,
+      "nom": "Emmanuel Macron",
+      "parti": "LREM / Renaissance",
+      "election": "2017-05-14",
+      "fin_mandat": null,
+      "duree_annees": null,
+      "motif_fin": null,
+      "mandats": [
+        { "debut": "2017-05-14", "fin": "2022-05-13" },
+        { "debut": "2022-05-13", "fin": null }
+      ]
+    }
+  ]
+}
